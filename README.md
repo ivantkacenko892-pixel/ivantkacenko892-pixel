@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/ivantkacenko892-pixel/automation-demos/main/docs/banner.png" alt="automation-demos: 7 small Python tools for content and Telegram workflows" width="100%">
+<img src="https://raw.githubusercontent.com/ivantkacenko892-pixel/automation-demos/main/docs/banner.png" alt="automation-demos: 8 small Python tools for content and Telegram workflows" width="100%">
 
 # Hi, I'm Ivan
 
@@ -17,7 +17,7 @@ Based in Germany. Open to remote and hybrid roles and projects in automation and
 ## Projects
 
 All of them live in **[automation-demos](https://github.com/ivantkacenko892-pixel/automation-demos)**:
-seven small Python tools, standard library only, 142 unit tests, checked by GitHub Actions on every push.
+eight small Python tools, standard library only, 249 unit tests, checked by GitHub Actions on every push.
 
 | Project | What it does |
 | --- | --- |
@@ -28,6 +28,7 @@ seven small Python tools, standard library only, 142 unit tests, checked by GitH
 | [news-duplicate-finder](https://github.com/ivantkacenko892-pixel/automation-demos/tree/main/news-duplicate-finder) | finds headlines about the same story (EN/UA/RU) |
 | [channel-analytics-report](https://github.com/ivantkacenko892-pixel/automation-demos/tree/main/channel-analytics-report) | CSV of post metrics -> Markdown report |
 | [folder-organizer](https://github.com/ivantkacenko892-pixel/automation-demos/tree/main/folder-organizer) | sorts files into folders, with dry run and undo |
+| [salon-booking-bot](https://github.com/ivantkacenko892-pixel/automation-demos/tree/main/salon-booking-bot) | Telegram booking bot for salons and clinics: no double bookings, reminders, EN/DE/UK |
 
 ## Tools I work with
 
